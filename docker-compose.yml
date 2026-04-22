@@ -1,0 +1,12 @@
+services:
+  micromib:
+    build: .
+    image: micromib:local
+    ports:
+      - "8080:8080"
+    environment:
+      RUST_LOG: ${RUST_LOG:-info}
+    # For host MIBs (optional), mount a volume:
+    # volumes:
+    #   - $HOME/.snmp/mibs:/mibs:ro
+    # Then set MIB dir in UI to /mibs

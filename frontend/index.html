@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>microMIB</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="bar">
+        <label>IP <input id="ip" type="text" value="192.168.1.50" /></label>
+        <label>Community <input id="community" type="text" value="public" /></label>
+        <label>MIB dir <input id="mibDir" type="text" class="wide" /></label>
+        <label>MIB <input id="mibName" type="text" placeholder="OA-QOS-MIB" /></label>
+        <button type="button" id="loadBtn">Load MIB</button>
+      </header>
+      <div class="main">
+        <aside class="left">
+          <h2>MIB tree</h2>
+          <div id="tree" class="tree"></div>
+          <div class="oid-box">
+            <div>Selected OID</div>
+            <code id="oidOut">(none)</code>
+            <div class="name" id="nameOut"></div>
+            <button type="button" id="walkBtn" disabled>Walk selected OID</button>
+          </div>
+        </aside>
+        <section class="out">
+          <h2>Output</h2>
+          <pre id="output"></pre>
+        </section>
+      </div>
+      <footer class="status" id="status">Ready</footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

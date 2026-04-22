@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #1a1b26;
+  color: #c0caf5;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+#app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  background: #16161e;
+  border-bottom: 1px solid #3b4252;
+}
+.bar input {
+  background: #24283b;
+  border: 1px solid #3b4252;
+  color: #c0caf5;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+}
+.wide {
+  min-width: 12rem;
+}
+button {
+  background: #7aa2f7;
+  color: #1a1b26;
+  border: none;
+  padding: 0.35rem 0.75rem;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.main {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+.left {
+  width: 380px;
+  min-width: 280px;
+  border-right: 1px solid #3b4252;
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem 0.75rem;
+  overflow: auto;
+}
+.tree {
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+  max-height: 50vh;
+  overflow: auto;
+  margin-bottom: 0.75rem;
+}
+.node-row {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  user-select: none;
+}
+.node-row .toggle {
+  width: 1.2rem;
+  cursor: pointer;
+  color: #7aa2f7;
+}
+.node-row .label {
+  cursor: pointer;
+  padding: 0.1rem 0.2rem;
+  border-radius: 2px;
+}
+.node-row .label:hover {
+  background: #2a2e3f;
+}
+.node-row .label.sel {
+  background: #414868;
+  color: #c0caf5;
+}
+.out {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0.5rem 0.75rem;
+}
+.out pre {
+  flex: 1;
+  margin: 0;
+  background: #16161e;
+  border: 1px solid #3b4252;
+  border-radius: 4px;
+  padding: 0.5rem;
+  overflow: auto;
+  font-size: 0.8rem;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+.oid-box {
+  margin-top: 0.5rem;
+  padding: 0.5rem 0;
+  border-top: 1px solid #3b4252;
+}
+.oid-box code {
+  display: block;
+  font-size: 0.85rem;
+  color: #bb9af7;
+  margin: 0.3rem 0;
+}
+.name {
+  font-size: 0.75rem;
+  color: #7c7f8a;
+  margin-bottom: 0.5rem;
+}
+h2 {
+  font-size: 0.9rem;
+  margin: 0.25rem 0 0.4rem 0;
+  color: #a9b1d6;
+}
+.status {
+  font-size: 0.8rem;
+  padding: 0.35rem 0.75rem;
+  background: #16161e;
+  border-top: 1px solid #3b4252;
+  color: #9aa5ce;
+}
